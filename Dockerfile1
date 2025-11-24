@@ -1,0 +1,16 @@
+RUN git clone https://github.com/pjreddie/darknet.git \
+    $ cd darknet
+ $ make
+ …
+
+$ wget https://data.pjreddie.com/files/yolov3.weights 
+$ ./darknet detector test cfg/coco.data cfg/yolov3.cfg yolov3.weights data/dog.jpg
+ …
+ Loading weights from yolov3.weights...Done!
+ data/dog.jpg: Predicted in 7.535026 seconds.
+ dog: 100%
+ truck: 92%
+ bicycle: 99%
+
+
+
